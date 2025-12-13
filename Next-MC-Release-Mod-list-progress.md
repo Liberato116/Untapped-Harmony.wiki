@@ -1,20 +1,27 @@
 | Status                      | Meaning                                       |
 | --------------------------- | --------------------------------------------- |
-| ✅ **Added**                 | Already included in your pack                 |
+| ✅ **Added**                 | Already included in the pack                 |
 | 🔄 **Needs Update**         | Not updated to the latest  MC Version         |
 | 🛑 **Outdated / Abandoned** | Dev seems inactive, repo dead                 |
 | ⚠️**Has Issues**            | Bugs, conflicts, or instability               |
-| 👀 **In Review**            | You’re still evaluating whether to include it |
+| 👀 **In Review**            | Still evaluating whether to include it |
 | ✨ **Optional**              | Nice-to-have or player-choice mods            |
-| ❌**Removed**                | You dropped it from the pack                  |
+| ❌**Removed**                | Dropped from the pack                  |
 | 🧱 Inherited                | From Simply Optimized                       |
+
+| Priority  | Description                                    |
+| --------- | ---------------------------------------------- |
+| ⭐ Iconic  | Provides an essential identity to the modpack. |
+| 🔥 High   | Things won't function without them.            |
+| 📌 Medium | Expected but not essential features.           |
+| ⬇️ Low    | Low impact or minimal cosmetic mods.           |
 
 | Mod                                                                                 | Status | Priority | Comment                                                                                                      |
 | ----------------------------------------------------------------------------------- | :----: | :------: | ------------------------------------------------------------------------------------------------------------ |
 | [Chat Heads](https://modrinth.com/mod/chat-heads)                                   |   ⚠️   |    ⬇️     | Bootup crash                                                                                                 |
 | [Zoomify](https://modrinth.com/mod/zoomify)                                         |   ✅    |    📌    | Expected feature                                                                                             |
-| [Mod Menu](https://modrinth.com/mod/modmenu)                                        |   ✅    |    📌    | Quick updates expected                                                                                       |
-| [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)                     |   ✅    |    📌    | Quick updates expected                                                                                       |
+| [Mod Menu](https://modrinth.com/mod/modmenu)                                        |   ✅    |    📌    | Quick updates, expected                                                                                       |
+| [LambDynamicLights](https://modrinth.com/mod/lambdynamiclights)                     |   ✅    |    📌    | Quick updates, expected                                                                                       |
 | [Respackopts](https://modrinth.com/mod/respackopts)                                 |   ✅    |    📌    | Resource pack support                                                                                        |
 | [AmbientSounds](https://modrinth.com/mod/ambientsounds)                             |   ✅    |    ⭐     | —                                                                                                            |
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered)       |   ✅    |    ⭐     | —                                                                                                            |
