@@ -9,6 +9,7 @@ The following changes are compared to Simply Optimized's defaults
 ### Video
 1.21.10 and below:
 - Fancy graphics
+
 1.21.11 and above:
 - Transparent leaves on
 
