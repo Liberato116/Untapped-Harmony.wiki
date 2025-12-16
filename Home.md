@@ -1,1 +1,1 @@
-Welcome to the Vanilla-Harmonize wiki!
+Welcome to the Untapped-Harmony wiki!
