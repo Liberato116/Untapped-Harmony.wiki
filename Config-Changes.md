@@ -14,33 +14,90 @@ The following changes are compared to Simply Optimized's defaults
 - Transparent leaves on
 
 ### Mods
-- **More Culling** leaves culling set to gap
-- **Physics Mod**
-	- Collapse Off.
-	- Custom mob physics types and disabled for problematic mobs (Slimes and Magma Cubes).
-	- Dropped Item Physics: False.
-	- Nether gravity: 13.5 Y (Roughly 1.4 times earth).
-	- End Gravity: 0.01, Y, 0.2 X, -0.2 Z.
-- **Dynamic Crosshair** 
-	- Crosshair can disappear completely, enhancing immersion.
-	- Less obtrusive block and item interaction crosshair.
-	- More precise ranged weapon crosshair.
-- **Smooth Swapping** custom curve and speed set to 190%
+
+- **AmbientSounds** general volume 0.75. _Note: Same as Presence Footsteps but milder, especially needed change at 100% master game volume._
+
+- **AppleSkin** food exhaustion underlay: False  
+    _Note: while saturation exposure is helpful to discern food quality, which experienced players already know, having exhaustion always displayed influences when you decide to eat. Disabling it requires the player to pay more attention to their hunger bar, matching vanilla principles_
+
+- **Auto HUD**
+	- Reveal health and hunger when not full'
+	- Do not hide crosshair (let Dynamic Crosshair handle this)
+
 - **Chunks Fade In**
-	- Fade near player: False.
-	- Animation enabled.
-	- Animate near player: False.
-- **Smooth GUI** animation time: 500 ms.
-- **Presence Footsteps** volume: 40%. *Note: default 70% is okay if you just installed the mod and want to test the sounds, but for regular gameplay it can get distracting.*
-- **AmbientSounds** general volume 0.75. *Note: Same as Presence Footsteps but milder, especially needed change at 100% master game volume.*
-- **InvMove** no sprint or sneak from inventories. *Note: Inventory movement is intentionally limited to preserve vanilla risk and commitment; jumping remains enabled to respect Minecraft’s terrain expectations.*
-- **Mouse Tweaks** Inventory position aware scroll direction.
-- **Detail Armor Bar** 
-	- No empty armor bar.
-	- Animation effect speed: Very fast (1.5X).
-- **ModMenu** compact list.
-- **Shulker Box Tooltip** always on. *Note: the mod features might be missed entirely if the player is not familiar with the mod*
-- **AppleSkin** food exhaustion underlay: False *Note: while saturation exposure is helpful to discern food quality, which experienced players already know, having exhaustion always displayed influences when you decide to eat. Disabling it requires the player to pay more attention to their hunger bar, matching vanilla principles*
-- **Cursors Extended** scale 120%
-- **Sounds** inventory and chat typing sounds disabled in favor of Move & Chat compatibility
+    
+    - Fade near player: False.
+        
+    - Animation enabled.
+        
+    - Animate near player: False.
+
+- **Cursors Extended** Item slot and grab cursors disabled.
+    
+- **Detail Armor Bar**
+    
+    - No empty armor bar.
+        
+    - Animation effect speed: Very fast (1.5X).
+
 - **Double Doors** fence gates enabled
+    
+- **Dynamic Crosshair**
+    
+    - Crosshair can disappear completely, enhancing immersion.
+        
+    - Less obtrusive block and item interaction crosshair.
+        
+    - More precise ranged weapon crosshair.
+
+- **Freecam**
+    
+    - movement speed 0.52 (X and Y)
+        
+    - Ignore all collision: No
+        
+    - Ignore transparent blocks and openable blocks: Yes  
+        _Note: full 1.0 movement speed is difficult to control, especially if you want to take a screenshot. Having some collision decreases the "cheaty" feel of the mod_
+
+- **InvMove** no sprint or sneak from inventories.  
+    _Note: Inventory movement is intentionally limited to preserve vanilla risk and commitment; jumping remains enabled to respect Minecraft’s terrain expectations._
+
+- **Item Interactions** animation off in favor of Immersive GUI's, Particles on via resource pack.
+
+- **ModMenu** compact list, adjacent to realms button.
+
+- **More Culling** leaves culling set to gap
+
+- **Mouse Tweaks** Inventory position aware scroll direction.
+
+- **Physics Mod**
+    
+    - Collapse Off.
+        
+    - Block physics type: Particles. Exceptions: Grass and all logs (stripped too) set to Crumbled Voxel type
+        
+    - Custom mob physics types (skeleton variants, zombie/zombified variants) and disabled for problematic mobs (Slimes and Magma Cubes).
+        
+    - Dropped Item Physics: False.
+        
+    - Nether gravity: 13.5 Y (Roughly 1.4 times Earth).
+        
+    - End Gravity: 0.01, Y, 0.2 X, -0.2 Z.
+
+- **Presence Footsteps** volume: 40%.  
+    _Note: default 70% is okay if you just installed the mod and want to test the sounds, but for regular gameplay it can get distracting._
+
+- **Shulker Box Tooltip** always on.  
+    _Note: the mod features might be missed entirely if the player is not familiar with the mod_
+
+- **Smooth GUI** animation time: 500 ms.
+
+- **Smooth Swapping** custom curve and speed set to 190%
+
+- **Sounds** inventory and chat typing sounds disabled in favor of Move & Chat compatibility
+
+- **Wavey Capes**
+    
+    - Wind mode: Waves
+        
+    - Cape movement: Simulation
