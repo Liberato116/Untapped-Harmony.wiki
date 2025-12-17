@@ -20,8 +20,8 @@
 
 | Mod                                                                                           | Status | Priority | Comment                                                                                                           |
 | --------------------------------------------------------------------------------------------- | :----: | :------: | ----------------------------------------------------------------------------------------------------------------- |
-| [Chat Heads](https://modrinth.com/mod/chat-heads)                                             |   ⚠️   |    ⬇️    | Bootup crash                                                                                                      |
-| [Falling Leaves](https://modrinth.com/mod/fallingleaves)                                      |   ⚠️   |    ⬇️    | Bootup Crash                                                                                                      |
+| [Chat Heads](https://modrinth.com/mod/chat-heads)                                             |   ✅   |    ⬇️    | ~~Bootup crash~~                                                                                                      |
+| [Falling Leaves](https://modrinth.com/mod/fallingleaves)                                      |   ✅   |    ⬇️    | ~~Bootup Crash~~                                                                                                      |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers)                                       |   ✅    |    📌    | —                                                                                                                 |
 | [AmbientSounds](https://modrinth.com/mod/ambientsounds)                                       |   ✅    |    ⭐     | —                                                                                                                 |
 | [AppleSkin](https://modrinth.com/mod/appleskin)                                               |   ✅    |    📌    | —                                                                                                                 |
