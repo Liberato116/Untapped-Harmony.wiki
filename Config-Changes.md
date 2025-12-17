@@ -15,7 +15,6 @@ The following changes are compared to Simply Optimized's defaults
 - See-Through leaves on.
 
 ### Mods
-
 - **AmbientSounds** general volume 0.75. _Note: Same as Presence Footsteps but milder, especially needed change at 100% master game volume._
 
 - **AppleSkin** food exhaustion underlay: False  
@@ -56,11 +55,17 @@ The following changes are compared to Simply Optimized's defaults
 - **Freecam**
     
     - movement speed 0.52 (X and Y).
+
+    - Initial perspective: first person. 
         
     - Ignore all collision: No.
         
     - Ignore transparent blocks and openable blocks: Yes  
         _Note: full 1.0 movement speed is difficult to control, especially if you want to take a screenshot. Having some collision decreases the "cheaty" feel of the mod._
+        
+    
+
+- **Immersive Hotbar** bouncy animation on.
 
 - **InvMove** no sprint or sneak from inventories.  
     _Note: Inventory movement is intentionally limited to preserve vanilla risk and commitment; jumping remains enabled to respect Minecraft’s terrain expectations._
@@ -108,3 +113,7 @@ The following changes are compared to Simply Optimized's defaults
     - Wind mode: Waves.
         
     - Cape movement: Simulation.
+
+- **Zoomify** 
+	- In the spirit of the pack, zoom requires a spyglass in the inventory.
+	- Sound behavior set to always.
