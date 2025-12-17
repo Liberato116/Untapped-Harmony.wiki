@@ -89,6 +89,10 @@ The following changes are compared to Simply Optimized's defaults
 - **Presence Footsteps** volume: 40%.  
     _Note: default 70% is okay if you just installed the mod and want to test the sounds, but for regular gameplay it can get distracting._
 
+- ***Shoulder Surfing Reloaded*** 
+    - Default perspective FIRST PERSON
+    - Replace default perspective: true
+
 - **Shulker Box Tooltip** always on.  
     _Note: the mod features might be missed entirely if the player is not familiar with the mod_
 
