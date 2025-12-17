@@ -40,6 +40,8 @@ The following changes are compared to Simply Optimized's defaults
         
     - Animation effect speed: Very fast (1.5X).
 
+- **Do a Barrel Roll** activation behaviour set to Hybrid Toggle (switch between vanilla and modded flight models while in-air)
+
 - **Double Doors** fence gates enabled
     
 - **Dynamic Crosshair**
