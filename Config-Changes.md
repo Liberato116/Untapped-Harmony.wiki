@@ -1,28 +1,29 @@
 The following changes are compared to Simply Optimized's defaults
 
 ### Controls
-- Mouse Sensitivity: 70%
-- iris reload U, shader selection I
-- Physics Mod grab object: Mouse 4
-
+- Mouse Sensitivity: 70%.
+- iris reload U, shader selection I.
+- Physics Mod grab object: Mouse 4.
+- Toggle all physics: F8, useful for multiplayer servers with competitive block breaking minigames, etc.
+- Now Playing: Right Ctrl to show previous song.
 
 ### Video
 1.21.10 and below:
-- Fancy graphics
+- Fancy graphics.
 
 1.21.11 and above:
-- Transparent leaves on
+- See-Through leaves on.
 
 ### Mods
 
 - **AmbientSounds** general volume 0.75. _Note: Same as Presence Footsteps but milder, especially needed change at 100% master game volume._
 
 - **AppleSkin** food exhaustion underlay: False  
-    _Note: while saturation exposure is helpful to discern food quality, which experienced players already know, having exhaustion always displayed influences when you decide to eat. Disabling it requires the player to pay more attention to their hunger bar, matching vanilla principles_
+    _Note: while saturation exposure is helpful to discern food quality, which experienced players already know, having exhaustion always displayed influences when you decide to eat. Disabling it requires the player to pay more attention to their hunger bar, matching vanilla principles._
 
 - **Auto HUD**
-	- Reveal health and hunger when not full
-	- Do not hide crosshair (let Dynamic Crosshair handle this)
+	- Reveal health and hunger when not full.
+	- Do not hide crosshair (let Dynamic Crosshair handle this).
 
 - **Chunks Fade In**
     
@@ -40,9 +41,9 @@ The following changes are compared to Simply Optimized's defaults
         
     - Animation effect speed: Very fast (1.5X).
 
-- **Do a Barrel Roll** activation behaviour set to Hybrid Toggle (switch between vanilla and modded flight models while in-air)
+- **Do a Barrel Roll** activation behaviour set to Hybrid Toggle (switch between vanilla and modded flight models while in-air).
 
-- **Double Doors** fence gates enabled
+- **Double Doors** fence gates enabled.
     
 - **Dynamic Crosshair**
     
@@ -54,12 +55,12 @@ The following changes are compared to Simply Optimized's defaults
 
 - **Freecam**
     
-    - movement speed 0.52 (X and Y)
+    - movement speed 0.52 (X and Y).
         
-    - Ignore all collision: No
+    - Ignore all collision: No.
         
     - Ignore transparent blocks and openable blocks: Yes  
-        _Note: full 1.0 movement speed is difficult to control, especially if you want to take a screenshot. Having some collision decreases the "cheaty" feel of the mod_
+        _Note: full 1.0 movement speed is difficult to control, especially if you want to take a screenshot. Having some collision decreases the "cheaty" feel of the mod._
 
 - **InvMove** no sprint or sneak from inventories.  
     _Note: Inventory movement is intentionally limited to preserve vanilla risk and commitment; jumping remains enabled to respect Minecraft’s terrain expectations._
@@ -68,7 +69,7 @@ The following changes are compared to Simply Optimized's defaults
 
 - **ModMenu** compact list, adjacent to realms button.
 
-- **More Culling** leaves culling set to gap
+- **More Culling** leaves culling set to gap.
 
 - **Mouse Tweaks** Inventory position aware scroll direction.
 
@@ -76,7 +77,7 @@ The following changes are compared to Simply Optimized's defaults
     
     - Collapse Off.
         
-    - Block physics type: Particles. Exceptions: Grass and all logs (stripped too) set to Crumbled Voxel type
+    - Block physics type: Particles. Exceptions: Grass and all logs (stripped too) set to Crumbled Voxel type.
         
     - Custom mob physics types (skeleton variants, zombie/zombified variants) and disabled for problematic mobs (Slimes and Magma Cubes).
         
@@ -90,20 +91,20 @@ The following changes are compared to Simply Optimized's defaults
     _Note: default 70% is okay if you just installed the mod and want to test the sounds, but for regular gameplay it can get distracting._
 
 - ***Shoulder Surfing Reloaded*** 
-    - Default perspective FIRST PERSON
-    - Replace default perspective: true
+    - Default perspective FIRST PERSON.
+    - Replace default perspective: true.
 
 - **Shulker Box Tooltip** always on.  
-    _Note: the mod features might be missed entirely if the player is not familiar with the mod_
+    _Note: the mod features might be missed entirely if the player is not familiar with the mod._
 
 - **Smooth GUI** animation time: 500 ms.
 
-- **Smooth Swapping** custom curve and speed set to 190%
+- **Smooth Swapping** custom curve and speed set to 190%.
 
-- **Sounds** inventory and chat typing sounds disabled in favor of Move & Chat compatibility
+- **Sounds** inventory and chat typing sounds disabled in favor of Move & Chat compatibility.
 
 - **Wavey Capes**
     
-    - Wind mode: Waves
+    - Wind mode: Waves.
         
-    - Cape movement: Simulation
+    - Cape movement: Simulation.
