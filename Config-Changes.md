@@ -21,7 +21,7 @@ The following changes are compared to Simply Optimized's defaults
     _Note: while saturation exposure is helpful to discern food quality, which experienced players already know, having exhaustion always displayed influences when you decide to eat. Disabling it requires the player to pay more attention to their hunger bar, matching vanilla principles_
 
 - **Auto HUD**
-	- Reveal health and hunger when not full'
+	- Reveal health and hunger when not full
 	- Do not hide crosshair (let Dynamic Crosshair handle this)
 
 - **Chunks Fade In**
