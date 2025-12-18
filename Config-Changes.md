@@ -47,10 +47,14 @@ The following changes are compared to Simply Optimized's defaults
 - **Dynamic Crosshair**
     
     - Crosshair can disappear completely, enhancing immersion.
+
+    - Highlight correct / incorrect tool: False.
         
     - Less obtrusive block and item interaction crosshair.
         
     - More precise ranged weapon crosshair.
+
+    - 1.21.11: Added spears as additional melee weapons.
 
 - **Freecam**
     
@@ -86,6 +90,8 @@ The following changes are compared to Simply Optimized's defaults
         
     - Custom mob physics types (skeleton variants, zombie/zombified variants) and disabled for problematic mobs (Slimes and Magma Cubes).
         
+    - Mob physics lifetime: 60.00 s.
+
     - Dropped Item Physics: False.
         
     - Nether gravity: 13.5 Y (Roughly 1.4 times Earth).
@@ -101,6 +107,8 @@ The following changes are compared to Simply Optimized's defaults
 
 - **Shulker Box Tooltip** always on.  
     _Note: the mod features might be missed entirely if the player is not familiar with the mod._
+
+- **Slot Cycler** slot display state set to Key.
 
 - **Smooth GUI** animation time: 500 ms.
 
