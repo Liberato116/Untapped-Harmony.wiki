@@ -5,7 +5,7 @@ The following changes are compared to Simply Optimized's defaults
 - iris reload U, shader selection I.
 - Physics Mod grab object: Mouse 4.
 - Toggle all physics: F8, useful for multiplayer servers with competitive block breaking minigames, etc.
-- Now Playing: Right Ctrl to show previous song.
+- Now Playing: Right Shift to play next song.
 
 ### Video
 1.21.10 and below:
@@ -58,14 +58,14 @@ The following changes are compared to Simply Optimized's defaults
 
 - **Freecam**
     
-    - movement speed 0.52 (X and Y).
+    - movement speed 0.53 (X and Y).
 
     - Initial perspective: first person. 
         
     - Ignore all collision: No.
         
     - Ignore transparent blocks and openable blocks: Yes  
-        _Note: full 1.0 movement speed is difficult to control, especially if you want to take a screenshot. Having some collision decreases the "cheaty" feel of the mod._
+        _Note: full 1.0 movement speed is difficult to control, especially if you want to line up a screenshot. Having some collision decreases the "cheaty" feel of the mod._
         
     
 
