@@ -1,4 +1,6 @@
 The following changes are compared to Performium's defaults
+### General
+- Fov: 90
 
 ### Controls
 - Mouse Sensitivity: 70%.
@@ -7,12 +9,17 @@ The following changes are compared to Performium's defaults
 - Toggle all physics: F8, useful for multiplayer servers with competitive block breaking minigames, etc.
 - Now Playing: Right Shift to play next song.
 
-### Video
-1.21.10 and below:
-- Fancy graphics.
+### Music & Sounds
+- Master volume set to 100%
+- Music volume set to 15%
 
-1.21.11 and above:
+### Video
 - See-Through leaves on.
+- Fancy clouds
+- Particles: all
+
+### Accessibility
+- View bobbing on
 
 ### Mods
 - **AmbientSounds** general volume 0.75. _Note: Same as Presence Footsteps but milder, especially needed change at 100% master game volume._
