@@ -17,6 +17,7 @@ The following changes are compared to Performium's defaults
 - See-Through leaves on.
 - Fancy clouds
 - Particles: all
+- GUI scale 3
 
 ### Accessibility
 - View bobbing on
