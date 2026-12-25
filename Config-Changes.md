@@ -76,6 +76,8 @@ The following changes are compared to Simply Optimized's defaults
 
 - **Item Interactions** animation off in favor of Immersive GUI's, Particles on via resource pack.
 
+- **Ji AFK Cinematic** No letterboxing (black bars) on afk.
+
 - **ModMenu** compact list, adjacent to realms button.
 
 - **More Culling** leaves culling set to gap.
