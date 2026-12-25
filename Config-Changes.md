@@ -76,9 +76,9 @@ The following changes are compared to Performium's defaults
 
 - **Item Interactions** animation off in favor of Immersive GUI's, Particles on via resource pack.
 
-- **Ji AFK Cinematic** No letterboxing (black bars) on afk.
+- **Ji AFK Cinematic** Music volume 25%, no letterboxing (black bars), damage pauses game, camera rotation on.
 
-- **ModMenu** compact list, adjacent to realms button.
+- **ModMenu** compact list, adjacent to realms button, game icon: insert.
 
 - **More Culling** leaves culling set to gap.
 
@@ -112,7 +112,7 @@ The following changes are compared to Performium's defaults
 
 - **Slot Cycler** slot display state set to Key.
 
-- **Smooth GUI** animation time: 500 ms.
+- **Smooth GUI** animation duration: 500 ms.
 
 - **Smooth Swapping** custom curve and speed set to 190%.
 
@@ -125,5 +125,5 @@ The following changes are compared to Performium's defaults
     - Cape movement: Simulation.
 
 - **Zoomify** 
-	- In the spirit of the pack, zoom requires a spyglass in the inventory.
+	- In the spirit of the modpack, zoom requires a spyglass anywhere in the inventory.
 	- Sound behavior set to always.
