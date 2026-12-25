@@ -1,4 +1,4 @@
-The following changes are compared to Simply Optimized's defaults
+The following changes are compared to Performium's defaults
 
 ### Controls
 - Mouse Sensitivity: 70%.
